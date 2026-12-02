@@ -1,0 +1,13 @@
+/build
+build/
+.agents/
+.clangd
+.cache/
+*.user
+*.exe
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
