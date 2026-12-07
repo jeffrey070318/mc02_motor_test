@@ -29,7 +29,7 @@ tests/
 - `MOTOR_TEST_MOTOR_ID`：电机 CAN ID（DJI `1..8` / GM6020 `1..7` / DM `1..15`）
 - `MOTOR_TEST_KEY_ACTIVE_LEVEL`：按键 `PA15` 有效电平（默认 `GPIO_PIN_RESET`）
 - `MOTOR_TEST_FIRE_RATE_HZ`：目标发弹频率（默认 `20.0f` Hz）
-- `MOTOR_TEST_BULLETS_PER_REV`：拨弹盘每圈弹丸数（默认 `10.0f`）
+- `MOTOR_TEST_BULLETS_PER_REV`：拨弹盘每圈弹丸数（默认 `8.0f`）；M2006 在 20 Hz、外接传动比 1:1 时，目标转子速度约 565.49 rad/s（5400 rpm），拨盘为 150 rpm。
 - `MOTOR_TEST_EXTERNAL_GEAR_RATIO`：拨盘与电机输出轴间外接减速比（直连为 `1.0f`）
 
 转速换算公式：
